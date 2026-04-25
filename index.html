@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Neonatal Health & Disease Predictor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: '#2c7da0',
+        secondary: '#61a5c2',
+        accent: '#a9d6e5',
+        success: '#2ecc71',
+        warning: '#f39c12',
+        danger: '#e74c3c',
+        neutral: '#f8f9fa'
+      },
+      fontFamily: { sans: ['Inter', 'sans-serif'] }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="font-sans bg-neutral text-slate-800">
+
+<div class="min-h-screen flex flex-col">
+
+  <!-- 1. HERO -->
+  <section class="relative pt-24 pb-32 overflow-hidden" style="background:linear-gradient(135deg,#0f4c75 0%,#2c7da0 100%)">
+    <div class="absolute inset-0 overflow-hidden opacity-20 pointer-events-none">
+      <div class="absolute -top-[10%] -left-[10%] w-[50%] h-[50%] rounded-full bg-white blur-3xl"></div>
+      <div class="absolute top-[60%] -right-[10%] w-[40%] h-[60%] rounded-full bg-secondary blur-3xl"></div>
+    </div>
+    <div class="max-w-6xl mx-auto px-6 relative z-10 text-center">
+      <div class="inline-flex items-center justify-center w-24 h-24 bg-white/10 backdrop-blur-md border border-white/20 rounded-full shadow-2xl mb-8">
+        <span class="text-5xl">👶</span>
+      </div>
+      <h1 class="text-4xl md:text-6xl font-black text-white tracking-tight mb-6 drop-shadow-sm">
+        Neonatal Health &amp; <br class="hidden md:block"/> Disease Predictor
+      </h1>
+      <p class="text-lg md:text-xl text-accent font-medium mb-10 max-w-2xl mx-auto">
+        AI-Powered Neonatal Care | Early Detection Saves Lives
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <button onclick="document.getElementById('assessment').scrollIntoView({behavior:'smooth'})"
+          class="px-8 py-4 bg-white text-primary rounded-full font-bold text-lg shadow-2xl hover:-translate-y-1 transition-all flex items-center gap-2">
+          Start Assessment
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </button>
+        <div class="flex items-center gap-3 px-6 py-4 bg-black/20 backdrop-blur-md rounded-full border border-white/10">
+          <div class="w-3 h-3 rounded-full bg-success animate-pulse" style="box-shadow:0 0 10px rgba(46,204,113,.8)"></div>
+          <span class="text-white font-semibold">97.04% Accuracy</span>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+      <svg class="relative block w-full h-[60px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.06,158.51,122.36,260.48,103.4Z" fill="#f8f9fa"/>
+      </svg>
+    </div>
+  </section>
+
+  <main class="flex-1 w-full bg-neutral -mt-1 relative z-20">
+
+    <!-- 2. DISEASE GALLERY -->
+    <section class="max-w-6xl mx-auto px-6 py-16">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-slate-800 mb-4">Conditions Screened</h2>
+        <p class="text-slate-500 max-w-2xl mx-auto">Our model evaluates clinical parameters across four critical neonatal conditions to provide rapid risk assessment.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all border border-slate-100 relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-1.5 bg-danger"></div>
+          <div class="text-4xl mb-4 p-3 bg-danger/10 w-16 h-16 rounded-xl flex items-center justify-center">🦠</div>
+          <h3 class="text-xl font-bold text-slate-800 mb-2">Neonatal Sepsis</h3>
+          <div class="mb-4"><span class="text-xs font-bold text-danger uppercase tracking-wider">Symptoms</span><p class="text-sm text-slate-600 mt-1">Temp instability, Poor feeding, Lethargy, Jaundice</p></div>
+          <div><span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Risk Factors</span><p class="text-sm text-slate-500 mt-1">Prematurity, Maternal infection, PROM</p></div>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all border border-slate-100 relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-1.5 bg-warning"></div>
+          <div class="text-4xl mb-4 p-3 bg-warning/10 w-16 h-16 rounded-xl flex items-center justify-center">🫁</div>
+          <h3 class="text-xl font-bold text-slate-800 mb-2">Resp. Distress</h3>
+          <div class="mb-4"><span class="text-xs font-bold text-warning uppercase tracking-wider">Symptoms</span><p class="text-sm text-slate-600 mt-1">Rapid breathing, Grunting, Cyanosis, Flaring</p></div>
+          <div><span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Risk Factors</span><p class="text-sm text-slate-500 mt-1">Prematurity, Maternal diabetes, C-section</p></div>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all border border-slate-100 relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-1.5" style="background:#8b5cf6"></div>
+          <div class="text-4xl mb-4 p-3 bg-purple-100 w-16 h-16 rounded-xl flex items-center justify-center">🧠</div>
+          <h3 class="text-xl font-bold text-slate-800 mb-2">Perinatal Asphyxia</h3>
+          <div class="mb-4"><span class="text-xs font-bold uppercase tracking-wider" style="color:#8b5cf6">Symptoms</span><p class="text-sm text-slate-600 mt-1">Low APGAR, Poor tone, Seizures, Altered state</p></div>
+          <div><span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Risk Factors</span><p class="text-sm text-slate-500 mt-1">Birth complications, Cord prolapse, Hypotension</p></div>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all border border-slate-100 relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-1.5 bg-success"></div>
+          <div class="text-4xl mb-4 p-3 bg-success/10 w-16 h-16 rounded-xl flex items-center justify-center">🔬</div>
+          <h3 class="text-xl font-bold text-slate-800 mb-2">Necrotizing Entero.</h3>
+          <div class="mb-4"><span class="text-xs font-bold text-success uppercase tracking-wider">Symptoms</span><p class="text-sm text-slate-600 mt-1">Abdominal distension, Bloody stools, Lethargy</p></div>
+          <div><span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Risk Factors</span><p class="text-sm text-slate-500 mt-1">Prematurity, Formula feeding, Ischemia</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HEALTHY REFERENCE -->
+    <section class="bg-white py-16 border-y border-slate-200">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex items-center gap-3 mb-10">
+          <div class="p-3 bg-primary/10 text-primary rounded-xl text-2xl">👶</div>
+          <h2 class="text-2xl font-bold text-slate-800">Healthy Newborn Reference Ranges</h2>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+          <div class="flex items-center gap-4 p-4 rounded-xl border border-success/20 bg-success/5"><div class="text-success text-xl">📊</div><div><div class="text-xs font-bold text-slate-500 uppercase tracking-wide">APGAR Score</div><div class="text-lg font-black text-slate-800 flex items-center gap-2">7–10 <span class="text-success text-sm">✓</span></div></div></div>
+          <div class="flex items-center gap-4 p-4 rounded-xl border border-success/20 bg-success/5"><div class="text-success text-xl">⚖️</div><div><div class="text-xs font-bold text-slate-500 uppercase tracking-wide">Birth Weight</div><div class="text-lg font-black text-slate-800 flex items-center gap-2">2500–4000 g <span class="text-success text-sm">✓</span></div></div></div>
+          <div class="flex items-center gap-4 p-4 rounded-xl border border-success/20 bg-success/5"><div class="text-success text-xl">💨</div><div><div class="text-xs font-bold text-slate-500 uppercase tracking-wide">Respiratory Rate</div><div class="text-lg font-black text-slate-800 flex items-center gap-2">30–60 /min <span class="text-success text-sm">✓</span></div></div></div>
+          <div class="flex items-center gap-4 p-4 rounded-xl border border-success/20 bg-success/5"><div class="text-success text-xl">❤️</div><div><div class="text-xs font-bold text-slate-500 uppercase tracking-wide">Heart Rate</div><div class="text-lg font-black text-slate-800 flex items-center gap-2">120–160 bpm <span class="text-success text-sm">✓</span></div></div></div>
+          <div class="flex items-center gap-4 p-4 rounded-xl border border-success/20 bg-success/5"><div class="text-success text-xl">🌡️</div><div><div class="text-xs font-bold text-slate-500 uppercase tracking-wide">Temperature</div><div class="text-lg font-black text-slate-800 flex items-center gap-2">36.5–37.5°C <span class="text-success text-sm">✓</span></div></div></div>
+          <div class="flex items-center gap-4 p-4 rounded-xl border border-success/20 bg-success/5"><div class="text-success text-xl">💧</div><div><div class="text-xs font-bold text-slate-500 uppercase tracking-wide">SpO₂</div><div class="text-lg font-black text-slate-800 flex items-center gap-2">&gt;95% <span class="text-success text-sm">✓</span></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ASSESSMENT FORM -->
+    <section id="assessment" class="max-w-6xl mx-auto px-6 py-20">
+      <div class="bg-white rounded-[2rem] shadow-2xl overflow-hidden border border-slate-100">
+        <div class="bg-slate-50 border-b border-slate-100 px-8 py-6 flex items-center gap-4">
+          <div class="p-3 bg-primary text-white rounded-xl shadow-md text-2xl">🩺</div>
+          <div>
+            <h2 class="text-2xl font-bold text-slate-800">Patient Assessment</h2>
+            <p class="text-slate-500">Enter clinical parameters for predictive analysis</p>
+          </div>
+        </div>
+        <div class="p-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+            <!-- Left -->
+            <div class="lg:col-span-7 space-y-8">
+              <div>
+                <label class="block text-sm font-bold text-slate-700 mb-3">Gestational Age</label>
+                <div class="flex p-1 bg-slate-100 rounded-xl" id="ga-tabs">
+                  <button data-val="preterm" class="ga-tab flex-1 py-3 px-4 rounded-lg text-sm font-bold transition-all capitalize text-slate-500">Preterm</button>
+                  <button data-val="term" class="ga-tab flex-1 py-3 px-4 rounded-lg text-sm font-bold transition-all capitalize bg-white text-primary shadow-sm">Term</button>
+                  <button data-val="post-term" class="ga-tab flex-1 py-3 px-4 rounded-lg text-sm font-bold transition-all capitalize text-slate-500">Post-term</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="col-span-1 sm:col-span-2 bg-slate-50 p-5 rounded-2xl border border-slate-100">
+                  <div class="flex justify-between items-end mb-4">
+                    <label class="block text-sm font-bold text-slate-700">APGAR Score <span class="text-slate-400 font-normal ml-1">(1 min)</span></label>
+                    <span id="apgar-display" class="text-2xl font-black text-success">7</span>
+                  </div>
+                  <input id="apgar" type="range" min="0" max="10" step="1" value="7" class="w-full h-2 rounded-lg appearance-none cursor-pointer" style="background:linear-gradient(to right,#e74c3c 30%,#f39c12 30%,#f39c12 60%,#2ecc71 60%)" />
+                  <div class="flex justify-between text-xs text-slate-400 font-bold mt-2 px-1"><span>0</span><span>5</span><span>10</span></div>
+                </div>
+
+                <div class="col-span-1 sm:col-span-2 bg-slate-50 p-5 rounded-2xl border border-slate-100">
+                  <div class="flex justify-between items-end mb-4">
+                    <label class="block text-sm font-bold text-slate-700">Blood Oxygen (SpO₂) <span class="text-slate-400 font-normal ml-1">(%)</span></label>
+                    <span id="spo2-display" class="text-2xl font-black text-success">98%</span>
+                  </div>
+                  <input id="spo2" type="range" min="0" max="100" step="1" value="98" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer" />
+                </div>
+
+                <div>
+                  <label class="text-sm font-bold text-slate-700 mb-2 flex items-center gap-2">🔬 CRP <span class="text-slate-400 font-normal">mg/L</span></label>
+                  <input id="crp" type="number" min="0" step="0.1" placeholder="e.g. 5.0" class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all shadow-sm" />
+                </div>
+                <div>
+                  <label class="text-sm font-bold text-slate-700 mb-2 flex items-center gap-2">💨 Resp Rate <span class="text-slate-400 font-normal">/min</span></label>
+                  <input id="rr" type="number" min="0" step="1" placeholder="e.g. 45" value="40" class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all shadow-sm" />
+                </div>
+                <div>
+                  <label class="text-sm font-bold text-slate-700 mb-2 flex items-center gap-2">🧪 WBC <span class="text-slate-400 font-normal">/μL</span></label>
+                  <input id="wbc" type="number" min="0" step="100" placeholder="e.g. 12000" class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all shadow-sm" />
+                </div>
+                <div>
+                  <label class="text-sm font-bold text-slate-700 mb-2 flex items-center gap-2">⚖️ Weight <span class="text-slate-400 font-normal">grams</span></label>
+                  <input id="weight" type="number" min="0" step="10" placeholder="e.g. 3200" value="3000" class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all shadow-sm" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Right -->
+            <div class="lg:col-span-5 bg-slate-50 rounded-2xl p-6 border border-slate-100 h-fit">
+              <h3 class="text-sm font-bold text-slate-800 uppercase tracking-wider mb-6 flex items-center gap-2">⚠️ Clinical Signs</h3>
+              <div id="switches" class="space-y-3">
+                <label class="switch-row" data-key="seizures"><span class="text-sm font-semibold text-slate-700">Seizures Observed</span><div class="switch-knob"><div class="switch-track"></div><div class="switch-dot"></div></div></label>
+                <label class="switch-row" data-key="grunting"><span class="text-sm font-semibold text-slate-700">Expiratory Grunting</span><div class="switch-knob"><div class="switch-track"></div><div class="switch-dot"></div></div></label>
+                <label class="switch-row" data-key="bloodCultures"><span class="text-sm font-semibold text-slate-700">Positive Blood Cultures</span><div class="switch-knob"><div class="switch-track"></div><div class="switch-dot"></div></div></label>
+                <label class="switch-row" data-key="resuscitate"><span class="text-sm font-semibold text-slate-700">Resuscitation Required</span><div class="switch-knob"><div class="switch-track"></div><div class="switch-dot"></div></div></label>
+                <label class="switch-row" data-key="icscrRetractions"><span class="text-sm font-semibold text-slate-700">Intercostal Retractions</span><div class="switch-knob"><div class="switch-track"></div><div class="switch-dot"></div></div></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-10 pt-8 border-t border-slate-100 flex flex-col sm:flex-row gap-4">
+            <button id="predict-btn" onclick="handlePredict()" class="flex-1 py-4 px-8 rounded-xl font-bold text-white text-lg transition-all flex items-center justify-center gap-3 shadow-lg hover:-translate-y-0.5 active:scale-[0.98]" style="background:linear-gradient(135deg,#2c7da0,#61a5c2)">
+              <span id="predict-icon">📊</span>
+              <span id="predict-text">Run AI Prediction</span>
+            </button>
+            <button onclick="handleReset()" class="py-4 px-8 rounded-xl font-bold text-slate-600 bg-slate-100 hover:bg-slate-200 transition-colors">Reset Form</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RESULTS -->
+    <section id="results-section" class="max-w-6xl mx-auto px-6 pb-20 hidden">
+      <div class="flex items-center gap-3 mb-8">
+        <div class="w-2 h-8 bg-primary rounded-full"></div>
+        <h2 class="text-3xl font-black text-slate-800">Analysis Results</h2>
+      </div>
+      <div id="results-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+    </section>
+
+    <!-- 6. HISTORY -->
+    <section class="bg-white py-20 border-t border-slate-200">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex items-center justify-between mb-8 flex-wrap gap-4">
+          <div>
+            <h2 class="text-2xl font-bold text-slate-800 flex items-center gap-2">⏱️ Prediction History</h2>
+            <p class="text-slate-500 mt-1">Review recent assessments</p>
+          </div>
+          <div class="flex gap-3">
+            <button onclick="exportCSV()" class="px-5 py-2.5 bg-primary/10 text-primary font-bold rounded-xl flex items-center gap-2 hover:bg-primary/20 transition-colors">⬇ Export CSV</button>
+            <button onclick="clearHistoryUI()" class="px-5 py-2.5 bg-white border-2 border-danger/20 text-danger font-bold rounded-xl flex items-center gap-2 hover:bg-danger/10 transition-colors">🗑 Clear</button>
+          </div>
+        </div>
+        <div id="history-container"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="bg-slate-900 text-slate-400 py-12 mt-auto">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+        <div>
+          <div class="flex items-center gap-2 text-white mb-4"><span class="text-2xl">👶</span><span class="font-bold text-xl">Neonatal Predictor</span></div>
+          <p class="text-sm leading-relaxed max-w-md"><strong>MEDICAL DISCLAIMER:</strong> This application is a clinical decision support tool and does not replace professional medical judgment. All predictions should be evaluated by qualified healthcare professionals in the context of complete patient history and physical examination.</p>
+        </div>
+        <div class="md:text-right">
+          <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-sm">Model Performance</h4>
+          <div class="inline-grid grid-cols-2 gap-x-8 gap-y-2 text-sm">
+            <span>Accuracy:</span><span class="text-white font-mono">97.04%</span>
+            <span>Precision:</span><span class="text-white font-mono">96.80%</span>
+            <span>Recall:</span><span class="text-white font-mono">97.20%</span>
+            <span>F1 Score:</span><span class="text-white font-mono">97.00%</span>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div class="flex items-center gap-2 text-danger font-bold bg-danger/10 px-4 py-2 rounded-lg border border-danger/20">⚠️ In case of emergency, call your nearest NICU immediately.</div>
+        <p class="text-sm">&copy; <span id="year"></span> Healthcare AI Solutions. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
